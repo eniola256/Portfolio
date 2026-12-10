@@ -79,4 +79,54 @@ export const projects = [
     github: null,
     learned: [],
   },
+  {
+    slug: "ae-vault",
+    name: "AE Vault",
+    type: "Emergency Contact Vault (Web App)",
+    img: "/vault.png",
+    alt: "AE Vault emergency contact vault web app",
+    summary:
+      "A web app that stores your important phone numbers and gets them back on any device if you lose your phone. You save the numbers that matter, such as family, your doctor and emergency contacts, then sign in with your phone number and password from anywhere to retrieve them in seconds. Accounts are confirmed through a Telegram bot instead of SMS, and every saved number is encrypted. Three contact slots are free, permanently.",
+    shortSummary:
+      "Store your important numbers and get them back on any device if you lose your phone.",
+    purpose:
+      "AE Vault is for anyone whose life lives in their phone's contact list. If your phone is lost or stolen, or you're stranded without it, you can sign in from any device and get the numbers that matter back in seconds.",
+    features: [
+      "Retrieve from any device: sign in with a phone number and password, and your numbers are back",
+      "Telegram bot verification: a bot confirms your number and sends codes, so there are no SMS costs",
+      "Encrypted storage: numbers are encrypted in the database (AES-256-GCM) and passwords are hashed",
+      "Account protection: lock-out after repeated wrong passwords, strong-password rules, rate limiting and Telegram sign-in alerts",
+      "Polished, responsive UI: one-screen landing page, modal sign-in forms, an animated network background and a mobile layout",
+    ],
+    cardStack: ["React", "Node.js", "Express", "PostgreSQL"],
+    stack: ["React 18", "Vite", "Node.js", "Express", "PostgreSQL (Supabase)", "Prisma", "Telegram Bot API", "bcrypt", "JWT cookie sessions", "zod", "Vercel", "Render"],
+    live: "https://emergency-contact-vault.vercel.app",
+    github: "https://github.com/eniola256/emergency-contact-vault",
+    learned: [],
+  },
+  {
+    slug: "zuez",
+    name: "ZUEZ",
+    type: "Streetwear E-commerce Store",
+    img: "/zuez.png",
+    alt: "ZUEZ streetwear e-commerce store",
+    summary:
+      "A full-stack online clothing store designed and built from scratch for a streetwear brand. Customers browse a clean product grid, pick a style and size, and check out as guests in either Naira or US Dollars, paying by card or bank transfer. The owner manages orders, stock and product photos from a password-protected admin page, with no code needed to add new clothes.",
+    shortSummary:
+      "A dark, editorial streetwear store with naira and dollar pricing, real payments and a private owner dashboard.",
+    purpose:
+      "Built for small fashion brands that want a fast, distinctive store without paying for a platform.",
+    features: [
+      "Dual currency: a ₦/$ switch changes every price, the bag and the checkout",
+      "Guest checkout with live payments through Bachs.io, with orders confirmed automatically when the payment webhook arrives",
+      "Stock protection: items are held for 30 minutes at checkout, so two people can't buy the last piece",
+      "Owner admin dashboard covering orders, shipping status, stock per size and photo upload to Cloudinary",
+      "Storm Editorial design: lightning-flash image reveals, a hover image swap and a uniform responsive grid (2, 3 or 4 columns)",
+    ],
+    cardStack: ["React", "Node.js", "Express", "PostgreSQL"],
+    stack: ["React 19", "Vite", "CSS", "Node.js", "Express", "PostgreSQL (Neon)", "Bachs.io", "Cloudinary", "Resend", "Vercel", "Render"],
+    live: "https://zue-zclothing.vercel.app",
+    github: "https://github.com/eniola256/ZUEZclothing",
+    learned: [],
+  },
 ];
