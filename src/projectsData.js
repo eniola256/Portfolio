@@ -1,5 +1,83 @@
 export const projects = [
   {
+    slug: "ae-vault",
+    name: "AE Vault",
+    type: "Emergency Contact Vault (Web App)",
+    img: "/vault.png",
+    alt: "AE Vault emergency contact vault web app",
+    summary:
+      "A web app that stores your important phone numbers and gets them back on any device if you lose your phone. You save the numbers that matter, such as family, your doctor and emergency contacts, then sign in with your phone number and password from anywhere to retrieve them in seconds. Accounts are confirmed through a Telegram bot instead of SMS, and every saved number is encrypted. Three contact slots are free, permanently.",
+    shortSummary:
+      "Store your important numbers and get them back on any device if you lose your phone.",
+    purpose:
+      "AE Vault is for anyone whose life lives in their phone's contact list. If your phone is lost or stolen, or you're stranded without it, you can sign in from any device and get the numbers that matter back in seconds.",
+    features: [
+      "Retrieve from any device: sign in with a phone number and password, and your numbers are back",
+      "Telegram bot verification: a bot confirms your number and sends codes, so there are no SMS costs",
+      "Encrypted storage: numbers are encrypted in the database (AES-256-GCM) and passwords are hashed",
+      "Account protection: lock-out after repeated wrong passwords, strong-password rules, rate limiting and Telegram sign-in alerts",
+      "Polished, responsive UI: one-screen landing page, modal sign-in forms, an animated network background and a mobile layout",
+    ],
+    cardStack: ["React", "Node.js", "Express", "PostgreSQL"],
+    stack: ["React 18", "Vite", "Node.js", "Express", "PostgreSQL (Supabase)", "Prisma", "Telegram Bot API", "bcrypt", "JWT cookie sessions", "zod", "Vercel", "Render"],
+    live: "https://emergency-contact-vault.vercel.app",
+    github: "https://github.com/eniola256/emergency-contact-vault",
+    learned: [],
+  },
+  {
+    slug: "zuez",
+    name: "ZUEZ",
+    type: "Streetwear E-commerce Store",
+    img: "/zuez.png",
+    alt: "ZUEZ streetwear e-commerce store",
+    summary:
+      "A full-stack online clothing store designed and built from scratch for a streetwear brand. Customers browse a clean product grid, pick a style and size, and check out as guests in either Naira or US Dollars, paying by card or bank transfer. The owner manages orders, stock and product photos from a password-protected admin page, with no code needed to add new clothes.",
+    shortSummary:
+      "A dark, editorial streetwear store with naira and dollar pricing, real payments and a private owner dashboard.",
+    purpose:
+      "Built for small fashion brands that want a fast, distinctive store without paying for a platform.",
+    features: [
+      "Dual currency: a ₦/$ switch changes every price, the bag and the checkout",
+      "Guest checkout with live payments through Bachs.io, with orders confirmed automatically when the payment webhook arrives",
+      "Stock protection: items are held for 30 minutes at checkout, so two people can't buy the last piece",
+      "Owner admin dashboard covering orders, shipping status, stock per size and photo upload to Cloudinary",
+      "Storm Editorial design: lightning-flash image reveals, a hover image swap and a uniform responsive grid (2, 3 or 4 columns)",
+    ],
+    cardStack: ["React", "Node.js", "Express", "PostgreSQL"],
+    stack: ["React 19", "Vite", "CSS", "Node.js", "Express", "PostgreSQL (Neon)", "Bachs.io", "Cloudinary", "Resend", "Vercel", "Render"],
+    live: "https://zue-zclothing.vercel.app",
+    github: "https://github.com/eniola256/ZUEZclothing",
+    learned: [],
+  },
+  {
+    slug: "yaba-deli",
+    name: "Yaba-deli",
+    type: "Campus Food Delivery Web App",
+    status: "In development",
+    img: "/yaba-deli.png",
+    alt: "Yaba-deli campus food delivery app",
+    summary:
+      "A food delivery web app for YABATECH students. Students browse nearby campus restaurants, order and pay online, and a runner buys the food and walks it to their hostel. It replaces queuing at the shop or leaving your room.",
+    shortSummary:
+  "A campus food delivery app for YABATECH students: order, pay online and get food walked to your hostel.",
+    purpose:
+      "A full-stack food delivery app built for YABATECH students to browse campus restaurants, order and pay online, and get their food delivered to their hostel, with no queuing and no leaving their room.",
+    features: [
+      "Multi-shop ordering with per-shop menus, image cards, +/− quantity controls, and a one-shop-per-cart rule enforced on both frontend and backend",
+      "Monnify payment flow with server-side verification, a webhook that re-checks every payment, and failed-payment handling",
+      "Customer accounts with phone/password sign-up confirmed via Telegram, password reset, rate-limited auth routes, and 30-day sliding sessions",
+      "Live order tracking, order history, and a responsive UI with a glass-style mobile bottom tab bar",
+      "Admin dashboard with an order status workflow and a contact → mark unavailable → refund-owed flow, plus Telegram order notifications to customers",
+    ],
+    progress:
+      "Admin screens for managing shops and menus, real shop ratings, automated refunds, and production testing of the payment webhook.",
+    cardStack: ["React", "Node.js", "Express", "PostgreSQL"],
+    stack: ["React", "Vite", "React Router", "Context API", "Node.js", "Express", "PostgreSQL", "Monnify", "Telegram Bot API", "Vercel", "Render"],
+    live: "https://yaba-deli.vercel.app/",
+    github: null,
+    learned: [],
+  },
+  {
     slug: "ae-cups",
     name: "AE Cups",
     type: "Coffee Shop Web App",
@@ -49,84 +127,6 @@ export const projects = [
     stack: ["React", "Vite", "CSS Grid", "Keyframes", "Custom properties", "IntersectionObserver", "Vercel"],
     live: "https://lookit-orpin.vercel.app/",
     github: null,
-    learned: [],
-  },
-  {
-    slug: "yaba-deli",
-    name: "Yaba-deli",
-    type: "Campus Food Delivery Web App",
-    status: "In development",
-    img: "/yaba-deli.png",
-    alt: "Yaba-deli campus food delivery app",
-    summary:
-      "A food delivery web app for YABATECH students. Students browse nearby campus restaurants, order and pay online, and a runner buys the food and walks it to their hostel. It replaces queuing at the shop or leaving your room.",
-    shortSummary:
-  "A campus food delivery app for YABATECH students: order, pay online and get food walked to your hostel.",
-    purpose:
-      "A full-stack food delivery app built for YABATECH students to browse campus restaurants, order and pay online, and get their food delivered to their hostel, with no queuing and no leaving their room.",
-    features: [
-      "Multi-shop ordering with per-shop menus, image cards, +/− quantity controls, and a one-shop-per-cart rule enforced on both frontend and backend",
-      "Monnify payment flow with server-side verification, a webhook that re-checks every payment, and failed-payment handling",
-      "Customer accounts with phone/password sign-up confirmed via Telegram, password reset, rate-limited auth routes, and 30-day sliding sessions",
-      "Live order tracking, order history, and a responsive UI with a glass-style mobile bottom tab bar",
-      "Admin dashboard with an order status workflow and a contact → mark unavailable → refund-owed flow, plus Telegram order notifications to customers",
-    ],
-    progress:
-      "Admin screens for managing shops and menus, real shop ratings, automated refunds, and production testing of the payment webhook.",
-    cardStack: ["React", "Node.js", "Express", "PostgreSQL"],
-    stack: ["React", "Vite", "React Router", "Context API", "Node.js", "Express", "PostgreSQL", "Monnify", "Telegram Bot API", "Vercel", "Render"],
-    live: "https://yaba-deli.vercel.app/",
-    github: null,
-    learned: [],
-  },
-  {
-    slug: "ae-vault",
-    name: "AE Vault",
-    type: "Emergency Contact Vault (Web App)",
-    img: "/vault.png",
-    alt: "AE Vault emergency contact vault web app",
-    summary:
-      "A web app that stores your important phone numbers and gets them back on any device if you lose your phone. You save the numbers that matter, such as family, your doctor and emergency contacts, then sign in with your phone number and password from anywhere to retrieve them in seconds. Accounts are confirmed through a Telegram bot instead of SMS, and every saved number is encrypted. Three contact slots are free, permanently.",
-    shortSummary:
-      "Store your important numbers and get them back on any device if you lose your phone.",
-    purpose:
-      "AE Vault is for anyone whose life lives in their phone's contact list. If your phone is lost or stolen, or you're stranded without it, you can sign in from any device and get the numbers that matter back in seconds.",
-    features: [
-      "Retrieve from any device: sign in with a phone number and password, and your numbers are back",
-      "Telegram bot verification: a bot confirms your number and sends codes, so there are no SMS costs",
-      "Encrypted storage: numbers are encrypted in the database (AES-256-GCM) and passwords are hashed",
-      "Account protection: lock-out after repeated wrong passwords, strong-password rules, rate limiting and Telegram sign-in alerts",
-      "Polished, responsive UI: one-screen landing page, modal sign-in forms, an animated network background and a mobile layout",
-    ],
-    cardStack: ["React", "Node.js", "Express", "PostgreSQL"],
-    stack: ["React 18", "Vite", "Node.js", "Express", "PostgreSQL (Supabase)", "Prisma", "Telegram Bot API", "bcrypt", "JWT cookie sessions", "zod", "Vercel", "Render"],
-    live: "https://emergency-contact-vault.vercel.app",
-    github: "https://github.com/eniola256/emergency-contact-vault",
-    learned: [],
-  },
-  {
-    slug: "zuez",
-    name: "ZUEZ",
-    type: "Streetwear E-commerce Store",
-    img: "/zuez.png",
-    alt: "ZUEZ streetwear e-commerce store",
-    summary:
-      "A full-stack online clothing store designed and built from scratch for a streetwear brand. Customers browse a clean product grid, pick a style and size, and check out as guests in either Naira or US Dollars, paying by card or bank transfer. The owner manages orders, stock and product photos from a password-protected admin page, with no code needed to add new clothes.",
-    shortSummary:
-      "A dark, editorial streetwear store with naira and dollar pricing, real payments and a private owner dashboard.",
-    purpose:
-      "Built for small fashion brands that want a fast, distinctive store without paying for a platform.",
-    features: [
-      "Dual currency: a ₦/$ switch changes every price, the bag and the checkout",
-      "Guest checkout with live payments through Bachs.io, with orders confirmed automatically when the payment webhook arrives",
-      "Stock protection: items are held for 30 minutes at checkout, so two people can't buy the last piece",
-      "Owner admin dashboard covering orders, shipping status, stock per size and photo upload to Cloudinary",
-      "Storm Editorial design: lightning-flash image reveals, a hover image swap and a uniform responsive grid (2, 3 or 4 columns)",
-    ],
-    cardStack: ["React", "Node.js", "Express", "PostgreSQL"],
-    stack: ["React 19", "Vite", "CSS", "Node.js", "Express", "PostgreSQL (Neon)", "Bachs.io", "Cloudinary", "Resend", "Vercel", "Render"],
-    live: "https://zue-zclothing.vercel.app",
-    github: "https://github.com/eniola256/ZUEZclothing",
     learned: [],
   },
 ];
